@@ -1,68 +1,25 @@
-# Hi, I'm Owenn
+# Hi, I'm Owenn 👋
 
-Welcome to my GitHub! Here's a bit about me and what I do.
+IT professional interested in infrastructure, virtualisation,
+automation, and self-hosting.
 
-## About Me
-I’m an IT professional with a passion for homelabs and exploring new technologies. I enjoy building and managing personal infrastructure projects, learning by doing, and sharing insights when I can.
+I enjoy building and maintaining my homelab, experimenting with new
+technologies, and documenting what I learn.
 
-I mostly document my homelab guides in **BookStack**, where I organize notes, setup instructions, and insights from my personal projects. Feel free to explore and use it as a reference: [https://bookstack.penguincave.link/](https://bookstack.penguincave.link/)
+**Documentation:** [BookStack](https://bookstack.penguincave.link/)
 
-## Technologies & Platforms
+### Technologies & Tools
 
-I enjoy working across a wide range of technologies. These are some of the platforms and tools I use most frequently in both my professional work and homelab projects.
+-   **Infrastructure:** Proxmox VE, Docker, Kubernetes, Linux
+-   **Monitoring:** Prometheus, Grafana, Loki, Zabbix
+-   **Networking:** Traefik, Cloudflare, Tailscale, Pi-hole, WireGuard
+-   **Storage & Backup:** ZFS, Proxmox Backup Server, Veeam, NFS, SMB
+-   **Microsoft:** Microsoft 365, Intune, Entra ID
+-   **Automation:** PowerShell, Bash, Git
+-   **Self-Hosting:** Home Assistant, Immich, Vaultwarden, BookStack
 
-### Infrastructure & Virtualisation
-- Proxmox VE
-- Kubernetes (k3s)
-- Docker & Docker Compose
-- Linux (Debian, Ubuntu, Alpine)
+### Contact
 
-### Monitoring & Observability
-- Zabbix
-- Grafana
-- Prometheus
-- Loki
-
-### Networking
-- Traefik
-- Cloudflare
-- Tailscale
-- Pi-hole
-- Unbound
-- WireGuard
-
-### Storage & Backup
-- Proxmox Backup Server (PBS)
-- ZFS
-- Veeam Backup & Replication
-- NFS & SMB
-
-### Automation & Development
-- PowerShell
-- Bash
-- Git
-
-### Microsoft & Cloud
-- Microsoft 365
-- Microsoft Intune
-- Microsoft Entra ID
-- Exchange Online
-- SharePoint Online
-- Google Workspace
-
-### Self-Hosting
-- BookStack
-- Home Assistant
-- Immich
-- Actual Budget
-- Vaultwarden
-- Arr Stack
-
-...and many other technologies that I continue to explore as I build, automate, and maintain infrastructure.
-
-
-
-## How to Reach Me
 Feel free to connect with me through:
 <br>
 
