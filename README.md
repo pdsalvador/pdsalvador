@@ -12,11 +12,11 @@ technologies, and documenting what I learn.
 
 -   **Infrastructure:** Proxmox VE, Docker, Kubernetes, Linux
 -   **Monitoring:** Prometheus, Grafana, Loki, Zabbix
--   **Networking:** Traefik, Cloudflare, Tailscale, Pi-hole, WireGuard
+-   **Networking:** pfSense, OPNsense, Fortinet, OpenWRT, Traefik, Cloudflare, Tailscale, Pi-hole, WireGuard
 -   **Storage & Backup:** ZFS, Proxmox Backup Server, Veeam, NFS, SMB
--   **Microsoft:** Microsoft 365, Intune, Entra ID
+-   **Cloud:** Microsoft 365, Entra ID, Google Workspace
 -   **Automation:** PowerShell, Bash, Git
--   **Self-Hosting:** Home Assistant, Immich, Vaultwarden, BookStack
+-   **Self-Hosting:** Home Assistant, Immich, Vaultwarden, BookStack, Arrstack
 
 ### Contact
 
